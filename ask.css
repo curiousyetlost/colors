@@ -1,0 +1,88 @@
+ask {
+	--iconWidth: 50px;
+	--elementPaddingHorizontal: 14px;
+	--elementPaddingHorizontalEmpty: 6px;
+
+	display: grid;
+	gap: var(--listGap);
+
+	askRow {
+		display: flex;
+		flex: 1 1 100%;
+		justify-content: center;
+		gap: inherit;
+	}
+
+	input,
+	textarea,
+	select {
+		padding: calc(var(--elementPaddingVertical) + 1em) var(--elementPaddingHorizontal) var(--elementPaddingVertical) var(--elementPaddingHorizontal);
+		margin: 0;
+		border: 0;
+		border-radius: 0;
+		/*min-width: 300px;*/
+		&[readonly] {
+			cursor: initial;
+		}
+	}
+
+	inputLabel {
+		border-radius: var(--elementRadius);
+		position: relative;
+
+		&,
+		&:after,
+		&:before {
+			display: inline-flex;
+			flex-grow: 1;
+		}
+		&:before,
+		&:after {
+			z-index: 10;
+			pointer-events: none;
+		}
+		&:after {
+			align-items: center;
+			font-weight: normal;
+			position: absolute;
+			top: 0;
+			line-height: 1;
+			height: 100%;
+			content: attr(text);
+			opacity: 0.4;
+			left: var(--elementPaddingHorizontal);
+		}
+
+		&:not(:has(input:placeholder-shown, textarea:placeholder-shown, select:placeholder-shown)):after,
+		&:has(input:focus, textarea:focus, select:focus):after {
+			opacity: 0.7;
+			font-size: 70%;
+			height: calc(1lh + 2 * var(--elementPaddingVertical));
+		}
+
+		&.icon {
+			input,
+			textarea,
+			select {
+				padding-left: var(--iconWidth);
+			}
+
+			&:after {
+				left: var(--iconWidth);
+			}
+
+			&:before {
+				justify-content: center;
+				top: 0;
+				height: 100%;
+				padding: 0 var(--elementPaddingHorizontal);
+				position: absolute;
+				align-items: center;
+				width: var(--iconWidth);
+			}
+		}
+	}
+	button:empty {
+		padding: var(--elementPaddingVertical) var(--elementPaddingHorizontalEmpty);
+	}
+}

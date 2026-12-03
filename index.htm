@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=10.0" />
+	<title>colors</title>
+	<link rel="preconnect" href="https://fonts.gstatic.com" />
+	<script src="jquery-4.0.0.min.js"></script>
+	<script src="colors.js"></script>
+	<link rel="stylesheet" href="googleFontPoppins.css" />
+	<link rel="stylesheet" href="fontHugeIcons.css" />
+	<link rel="stylesheet" href="icons.css" />
+	<link rel="stylesheet" href="animation.css" />
+	<link rel="stylesheet" href="elements.css" />
+	<link rel="stylesheet" href="ask.css" />
+	<link rel="stylesheet" href="colors.css" />
+</head>
+
+<body>
+
+	<main>
+		<h1>convert to hsl</h1>
+		<ask>
+			<askrow id="in">
+				<inputlabel text="hex" class="icon web">
+					<input type="text" key="hex" placeholder=" " value="">
+				</inputlabel>
+				<button class="submit icon paste" action="pasteHex" title="paste hex value"></button>
+				<inputlabel text="rgb/rgba" class="icon photo">
+					<input type="text" key="rgb" placeholder=" " value="">
+				</inputlabel>
+				<button class="submit icon paste" action="pasteRgb" title="paste rgb/rgba value"></button>
+				<inputlabel text="cmyk" class="icon print">
+					<input type="text" key="cmyk" placeholder=" " value="">
+				</inputlabel>
+				<button class="submit icon paste" action="pasteHex" title="paste cmyk value"></button>
+			</askrow>
+			<askrow id="out">
+				<inputlabel text="hsla" class="icon code">
+					<input type="text" key="hsl" placeholder=" " value="" readonly>
+				</inputlabel>
+				<button class="submit icon copy" action="copyHsl" title="copy hsl value"></button>
+			</askrow>
+		</ask>
+		<color></color>
+	</main>
+	<footer>
+		<copyright>&copy; <a href="https://avisato.com" target="_blank">avi sato</a>. it is free to use under the creative commons
+			attribution-noderivatives license (<a href="https://creativecommons.org/licenses/by-nd/4.0/deed.en" target="_blank">cc-by-nd</a>).</copyright>
+	</footer>
+</body>
+
+</html>

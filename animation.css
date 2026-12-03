@@ -1,0 +1,49 @@
+:root {
+	interpolate-size: allow-keywords;
+}
+body {
+	transition:
+		color 0.3s ease-in,
+		background 0.3s ease-in;
+}
+.icon {
+	transition:
+		border-color 0.3s ease-in,
+		opacity 0.3s ease-in,
+		background 0.03s ease-in,
+		transform 0.05s ease;
+	&:before {
+		transition: color 0.3s ease-in;
+	}
+}
+button,
+input[type="checkbox"] {
+	&:active {
+		/* shrink and grow on active */
+		/*transform: scale(0.91);*/
+	}
+}
+.logoCircle {
+	transition: fill 0.2s ease-in;
+}
+ask {
+	inputLabel,
+	inputLabel.icon {
+		transition: background 0.2s ease-in;
+	}
+	inputLabel:after {
+		transition:
+			height 0.2s ease-in,
+			width 0.2s ease-in,
+			opacity 0.2s ease-in,
+			font-size 0.2s ease-in;
+	}
+}
+
+languages {
+	transition:
+		height 0.4s ease-in,
+		width 0.4s ease-in,
+		opacity 0.4s ease-in,
+		padding 0.4s ease-in;
+}

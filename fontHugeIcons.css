@@ -1,0 +1,10 @@
+@font-face {
+	font-family: "hugeicons-stroke-rounded";
+	src: url("https://use.hugeicons.com/font/hgi-stroke-rounded.eot?t=1778060577158"); /* IE9*/
+	src:
+		url("https://use.hugeicons.com/font/hgi-stroke-rounded.eot?t=1778060577158#iefix") format("embedded-opentype"),
+		url("https://use.hugeicons.com/font/hgi-stroke-rounded.woff2?t=1778060577158") format("woff2"),
+		url("https://use.hugeicons.com/font/hgi-stroke-rounded.woff?t=1778060577158") format("woff"),
+		url("https://use.hugeicons.com/font/hgi-stroke-rounded.ttf?t=1778060577158") format("truetype"),
+		url("https://use.hugeicons.com/font/hgi-stroke-rounded.svg?t=1778060577158#hugeicons-stroke-rounded") format("svg"); /* iOS 4.1- */
+}

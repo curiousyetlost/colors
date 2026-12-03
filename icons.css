@@ -1,0 +1,33 @@
+@font-face {
+	/* ensure if icon font can't load icons don't get replaced by unicode squares */
+	font-family: "blank";
+	src: local("Arial");
+	size-adjust: 0%;
+}
+
+.icon {
+	&:before {
+		font-family: "hugeicons-stroke-rounded", blank, sans-serif;
+		font-weight: bold;
+		font-size: 130%;
+		pointer-events: none;
+	}
+	&.web:before {
+		content: "\f29d8";
+	}
+	&.print:before {
+		content: "\f23a7";
+	}
+	&.photo:before {
+		content: "\f18a4";
+	}
+	&.code:before {
+		content: "\f30e7";
+	}
+	&.copy:before {
+		content: "\f1a7c";
+	}
+	&.paste:before {
+		content: "\f19e1";
+	}
+}

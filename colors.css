@@ -1,0 +1,268 @@
+*,
+*::before,
+*::after {
+	min-width: 0;
+	overflow-wrap: anywhere;
+	font-weight: inherit;
+	box-sizing: inherit;
+	margin: 0;
+	padding: 0;
+	color: inherit;
+	font-family: inherit;
+	font-smooth: always;
+	-webkit-font-smoothing: antialiased;
+	text-wrap: inherit;
+	line-height: inherit;
+	list-style: none;
+	text-decoration: none;
+	border: none;
+	outline: none;
+	background: none;
+	appearance: none;
+	resize: none;
+}
+html {
+	-moz-text-size-adjust: none;
+	-webkit-text-size-adjust: none;
+	text-size-adjust: none;
+}
+body {
+	box-sizing: border-box;
+	font-family: poppins, sans-serif;
+	font-size: 16px;
+	font-weight: 300;
+	line-height: 1.8;
+	text-wrap: pretty;
+	display: grid;
+	height: 100dvh;
+	width: 100dvw;
+	grid-template-rows: auto 1fr auto;
+}
+h1 {
+	font-size: 2rem;
+	margin: 14px 0;
+}
+h2 {
+	font-size: 1.75rem;
+	margin: 12px 0;
+}
+h3 {
+	font-size: 1.45rem;
+	margin: 10px 0;
+}
+h4 {
+	font-size: 1.1rem;
+	margin: 8px 0;
+}
+h5 {
+	font-size: 0.9rem;
+	margin: 6px 0;
+}
+h6 {
+	font-size: 0.7rem;
+	margin: 4px 0;
+}
+span,
+input,
+button,
+textarea,
+select {
+	font: inherit;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	text-wrap: balance;
+	line-height: 1.1;
+}
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	color: inherit;
+}
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+img,
+picture,
+video,
+canvas,
+svg {
+	max-width: 100%;
+	padding: 4px 8px;
+	margin: 0;
+}
+header {
+	display: grid;
+	place-items: center;
+	text-align: center;
+	padding: 10px 40px;
+	gap: 18px;
+	white-space: nowrap;
+	font-size: 80%;
+}
+footer {
+	padding: 10px 40px;
+	text-align: center;
+}
+sliders {
+	justify-content: center;
+	display: flex;
+	gap: 20px;
+}
+input {
+	width: 100%;
+}
+main {
+	display: grid;
+	gap: 12px;
+	overflow-y: scroll;
+	padding: 20px 24px;
+	align-content: start;
+	border-top: 1px solid hsl(from var(--f) h s l / 0.4);
+	border-bottom: 1px solid hsl(from var(--f) h s l / 0.4);
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+	/* disable autofill yellow background on safari by delaying background/color changes 9999s (yes, this is the only way because it ignores overrides) */
+	-webkit-transition: "color 9999s ease-out, background-color 9999s ease-out";
+	-webkit-transition-delay: 9999s;
+}
+
+:root {
+	--brandHue: 188;
+	--brandSaturation: 70%;
+	--brandLightness: 35%;
+	--brandBaseColor: var(--brandHue) var(--brandSaturation) var(--brandLightness);
+
+	--hoverShift: 10%;
+	--activeShift: 10%;
+	--logoColor: hsla(var(--brandHue) var(--brandSaturation) var(--brandLightness) / 1);
+
+	/* dark mode colors */
+	--backgroundColor: hsla(var(--brandHue) 12% 9% / 1);
+	--foregroundColor: hsla(var(--brandHue) 0% 100% / 0.8);
+	--levelUp: var(--brandHue) 0% 100%;
+	--levelUpOpaque: var(--brandHue) 12% 12%;
+	--levelUp2Opaque: var(--brandHue) 12% 18%;
+
+	--buttonBase: var(--brandHue) var(--brandSaturation) 35%;
+	--buttonHover: var(--brandHue) var(--brandSaturation) 45%;
+	--buttonActive: var(--brandHue) var(--brandSaturation) 55%;
+}
+
+body:has(.mode:checked) {
+	/* light mode colors */
+	--backgroundColor: hsla(var(--brandHue) 12% 82% / 1);
+	--foregroundColor: hsla(var(--brandHue) 0% 0% / 0.93);
+	--levelUp: var(--brandHue) 0% 0%;
+	--levelUpOpaque: var(--brandHue) 12% 78%;
+	--levelUp2Opaque: var(--brandHue) 12% 72%;
+}
+
+body {
+	background-color: var(--backgroundColor);
+	color: var(--foregroundColor);
+}
+.logoFill {
+	fill: var(--logoColor);
+}
+#headerLogo:hover .logoCircle {
+	fill: hsl(var(--buttonActive));
+}
+
+a {
+	border-color: hsla(var(--brandBaseColor) / 0.8);
+}
+a:hover {
+	border-color: hsla(var(--brandBaseColor) / 0.9);
+}
+a:active {
+	border-color: hsla(var(--brandBaseColor) / 1);
+}
+button:before,
+input[type="checkbox"] {
+	color: hsl(var(--buttonBase));
+}
+button:hover:before,
+input[type="checkbox"]:hover {
+	color: hsl(var(--buttonHover));
+}
+button:hover,
+input[type="checkbox"]:hover {
+	background: hsla(var(--buttonHover) / 0.2);
+}
+button:active:before,
+input[type="checkbox"]:active {
+	color: hsl(var(--buttonActive));
+}
+button:active,
+input[type="checkbox"]:active {
+	background: hsla(var(--buttonActive) / 0.3);
+}
+
+nav buttons {
+	/*background: hsla(var(--levelUp) / 0.05);*/
+}
+ask {
+	inputLabel {
+		background: hsla(var(--levelUp) / 0.03);
+	}
+	inputLabel:has(input:focus) {
+		background: hsla(var(--buttonActive) / 0.12);
+	}
+	inputLabel:before {
+		color: hsl(var(--buttonBase));
+	}
+	inputLabel:has(input:focus):before {
+		color: hsl(var(--buttonActive));
+	}
+}
+
+languages {
+	background: hsla(var(--levelUpOpaque) / 0.7);
+}
+
+notifications {
+	notification {
+		font-weight: normal;
+		background: linear-gradient(to right, hsla(var(--buttonActive) / 0.3), hsla(var(--buttonActive) / 0.5));
+		background-color: hsla(var(--buttonBase) / 0.8);
+		&.error {
+			--buttonBase: 355 70% 35%;
+			--buttonActive: 355 70% 55%;
+		}
+	}
+}
+
+color {
+	display: block;
+	margin: 18px auto;
+	border-radius: 18px;
+	height: 100px;
+	width: 100px;
+	background: transparent;
+}
+
+@media only screen and (max-width: 768px) {
+	askrow#in,
+	askrow#out {
+		display: grid;
+		grid-template-columns: auto auto;
+		gap: 12px;
+	}
+}

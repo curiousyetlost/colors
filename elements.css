@@ -1,0 +1,69 @@
+:root {
+	--elementGap: 4px;
+	--buttonGap: 7px;
+	--listGap: 11px;
+	--elementRadius: 9px;
+	--elementPaddingVertical: 6px;
+	--elementPaddingHorizontal: 7px;
+}
+
+button,
+input,
+textarea,
+select,
+buttons > * {
+	padding: var(--elementPaddingVertical) var(--elementPaddingHorizontal);
+	border-radius: var(--elementRadius);
+	cursor: pointer;
+	display: inline-flex;
+	justify-content: center;
+	align-items: center;
+	gap: var(--buttonGap);
+	font-weight: normal;
+	min-width: 0;
+}
+input[type="file"] {
+	display: none;
+}
+textarea {
+	min-height: 150px;
+	field-sizing: content;
+}
+input:not([type="checkbox"]):not([type="radio"]),
+textarea,
+select {
+	width: 100%;
+}
+copyright {
+	font-size: 70%;
+	font-weight: normal;
+	text-wrap: balance;
+	line-height: 1.8;
+}
+a {
+	border-bottom-width: 2px;
+	border-bottom-style: solid;
+}
+button,
+.icon {
+	line-height: 1;
+}
+buttons {
+	display: inline-flex;
+	justify-content: flex-start;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: var(--elementGap);
+}
+ul,
+ol {
+	display: flex;
+	flex-direction: column;
+	gap: var(--listGap);
+}
+main {
+	button {
+		justify-self: center;
+		align-self: center;
+	}
+}
